@@ -1,4 +1,4 @@
-package kz.attractor.java;
+package kz.attractor.java.models;
 
 import java.util.Objects;
 import java.util.Random;

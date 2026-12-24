@@ -1,4 +1,8 @@
-package kz.attractor.java;
+package kz.attractor.java.services;
+
+import kz.attractor.java.models.Car;
+import kz.attractor.java.models.CarState;
+import kz.attractor.java.models.ParkingLogEntry;
 
 import java.util.ArrayList;
 import java.util.HashMap;

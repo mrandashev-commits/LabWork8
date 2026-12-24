@@ -1,4 +1,6 @@
-package kz.attractor.java;
+package kz.attractor.java.services;
+
+import kz.attractor.java.models.TariffRule;
 
 import java.util.ArrayList;
 import java.util.List;

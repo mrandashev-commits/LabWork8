@@ -1,4 +1,4 @@
-package kz.attractor.java;
+package kz.attractor.java.models;
 
 public enum CarState {
     ON_PARKING("на парковке"),

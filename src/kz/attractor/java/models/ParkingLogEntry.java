@@ -1,4 +1,4 @@
-package kz.attractor.java;
+package kz.attractor.java.models;
 
 public class ParkingLogEntry {
     private static final int FREE_DURATION_LIMIT_MINUTES = 30;
