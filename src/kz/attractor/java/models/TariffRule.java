@@ -31,5 +31,17 @@ public class TariffRule {
     public int getCentsPerFiveMinutes() {
         return centsPerFiveMinutes;
     }
+
+    @Override
+    public String toString() {
+        String price;
+        if (centsPerFiveMinutes == 0) {
+            price = "бесплатно";
+        } else {
+            price = centsPerFiveMinutes + " центов за 5 минут";
+        }
+
+        return String.format("%02d:00 - %02d:00 | %s", startHour, endHour, price);
+    }
 }
 
