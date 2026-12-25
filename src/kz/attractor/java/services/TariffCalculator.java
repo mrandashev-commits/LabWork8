@@ -4,7 +4,6 @@ import kz.attractor.java.models.TariffRule;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.prefs.PreferenceChangeListener;
 
 public class TariffCalculator {
 
@@ -36,7 +35,13 @@ public class TariffCalculator {
     }
 
     public int calculateStepCostCents(int simulationMinute) {
-        return 10;
+        int hour = simulationMinute / 60 % 24;
+        for (TariffRule rule : rules) {
+            if (rule.getStartHour() <= hour && hour < rule.getEndHour()) {
+                return rule.getCentsPerFiveMinutes();
+            }
+        }
+        return 0;
     }
 }
 
