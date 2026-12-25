@@ -37,10 +37,16 @@ public class TariffCalculator {
     public int calculateStepCostCents(int simulationMinute) {
         int hour = simulationMinute / 60 % 24;
         for (TariffRule rule : rules) {
-            if (rule.getStartHour() <= hour && hour < rule.getEndHour()) {
+            int start = rule.getStartHour();
+            int end = rule.getEndHour();
+            boolean matches = (start < end)
+                    ? (hour >= start && hour < end)
+                    : (hour >= start || hour < end);
+            if (matches) {
                 return rule.getCentsPerFiveMinutes();
             }
         }
+
         return 0;
     }
 }

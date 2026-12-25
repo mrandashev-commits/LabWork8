@@ -20,7 +20,9 @@ public class HistogramPrinter {
         for (int i = 0; i < dailyValues.length; i++) {
             int barHeight = 0;
             if (maxValue > 0) {
-                barHeight = (int) Math.round(dailyValues[i] / maxValue * maxBarHeight);
+                long rounded = Math.round(dailyValues[i] / maxValue * maxBarHeight);
+                barHeight = Long.valueOf(rounded).intValue();
+
             }
 
             for (int j = 0; j < barHeight; j++) {
